@@ -1,1 +1,27 @@
-hola mundo
+
+
+# --- INTENTO 1 ---
+u1 = input("Intento 1 - Usuario: ")
+p1 = input("Intento 1 - Contraseña: ")
+
+if u1 == USUARIO_DB and p1 == PASSWORD_DB:
+    print("Bienvenido, admin. (Intento 1)")
+else:
+    # --- INTENTO 2 ---"Hola Mundo"
+    print("Credenciales incorrectas. Intenta de nuevo.\n")
+    u2 = input("Intento 2 - Usuario: ")
+    p2 = input("Intento 2 - Contraseña: ")
+    
+    if u2 == USUARIO_DB and p2 == PASSWORD_DB:
+        print("Bienvenido, admin. (Intento 2)")
+    else:
+        # --- INTENTO 3 ---
+        print("Credenciales incorrectas. Último intento.\n")
+        u3 = input("Intento 3 - Usuario: ")
+        p3 = input("Intento 3 - Contraseña: ")
+        
+        if u3 == USUARIO_DB and p3 == PASSWORD_DB:
+            print("Bienvenido, admin. (Intento 3)")
+        else:
+            # --- FALLO TOTAL ---
+            print("Cuenta bloqueada.")
